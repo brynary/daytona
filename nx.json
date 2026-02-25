@@ -42,6 +42,10 @@
       "apiClient",
       "{workspaceRoot}/hack/python-client/openapi-templates/**/*",
       "{workspaceRoot}/hack/python-client/postprocess.sh"
+    ],
+    "rustApiClient": [
+      "apiClient",
+      "{workspaceRoot}/hack/rust-client/postprocess.sh"
     ]
   },
   "neverConnectToCloud": true,
